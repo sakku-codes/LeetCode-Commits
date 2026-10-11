@@ -10,17 +10,29 @@
  */
 class Solution {
     public ListNode reverseList(ListNode head) {
-        ListNode curr = head;
-        ListNode prev = null;
-        ListNode next;
-        
-        while(curr != null){
-            next = curr.next;
-            curr.next = prev;
-            prev = curr;
-            curr = next;
+       ListNode prev = null;
+       ListNode curr = head;
+       ListNode next;
+
+       ListNode ans = recursionReverseLL(curr,prev);
+       return ans;
+
+    
+       
+}
+
+    public ListNode recursionReverseLL(ListNode curr,ListNode prev){
+        if(curr == null){
+            return prev;
         }
 
-        return prev;
+        ListNode next = curr.next;
+        curr.next = prev;
+        prev = curr;
+        curr = next;
+
+        return recursionReverseLL(curr,prev);
+
+
     }
 }
