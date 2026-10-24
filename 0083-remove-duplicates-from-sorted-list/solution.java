@@ -10,22 +10,24 @@
  */
 class Solution {
     public ListNode deleteDuplicates(ListNode head) {
-        ListNode curr = head;
-
-        ListNode prev = curr;
-        if(curr == null){
-            return curr;
+        ListNode prev = head;
+        if(head == null){
+            return head;
         }
-        while(curr != null){
-            if(curr.val == prev.val){
-                curr = curr.next;
+        ListNode next = prev.next;
+        prev.next = null;
+        while(next != null){
+            if(prev.val == next.val){
+                next = next.next;
+                continue;
             }
             else{
-                prev.next = curr;
-                prev = curr;
+                prev.next = next;
+                prev = next;
+                next = prev.next;
+                prev.next = null;
             }
         }
-        prev.next = null;
         return head;
     }
 }
