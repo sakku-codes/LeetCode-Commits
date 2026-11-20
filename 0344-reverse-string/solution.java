@@ -1,16 +1,15 @@
 class Solution {
     public void reverseString(char[] s) {
-        swap(s,0,s.length-1);
-    }
-    public void swap(char[] s,int i, int j){
-       if(i>=j){
-        return;
-       }
-       char c = s[i];
-       s[i] = s[j];
-       s[j] = c;
+        int left = 0;
+        int right = s.length - 1;
 
-       swap(s,i+1,j-1);
+        while(left < right){
+            char temp = s[left];
+            s[left] = s[right];
+            s[right] = temp;
+
+            left++;
+            right--;
+        }
     }
-    
 }
