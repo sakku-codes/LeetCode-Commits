@@ -68,7 +68,7 @@
       slug,
       title,
       number: numberMatch ? Number(numberMatch[1]) : null,
-      url: url.origin + url.pathname
+      url: `${url.origin}/problems/${slug}/`
     };
   }
 
