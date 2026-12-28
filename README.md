@@ -43,12 +43,6 @@ Each numbered folder represents a LeetCode problem. The sync action generates th
 |---|---|
 | Java | Primary language for submitted solutions |
 
-## Instant Accepted-submission sync (browser extension)
-
-A local Chrome/Edge extension is available in the [`extension/` folder](./extension/README.md). It watches for a Submit click followed by an Accepted verdict, confirms Java is selected, and uploads the source plus problem metadata to `accepted-submissions/`.
-
-This is separate from the weekly GitHub Actions sync. It requires local installation and a fine-grained GitHub token. See the [extension setup and security notes](./extension/README.md).
-
 ## Automatic synchronization
 
 This repository uses [joshcai/leetcode-sync](https://github.com/joshcai/leetcode-sync), configured in the file:
