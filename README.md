@@ -92,7 +92,7 @@ This keeps the GitHub repository focused on code while preserving deeper learnin
 ## Profiles
 
 - **GitHub:** [@sakku-codes](https://github.com/sakku-codes)
-- **LeetCode:** [LeetCode](https://leetcode.com/)
+- **LeetCode:** [@sakshamgarg247](https://leetcode.com/u/sakshamgarg247/)
 
 ---
 
